@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const r = JSON.parse\\(localStorage.getItem\\('run-data'\\) || '[]'\\); if \\(!r[0] || r[0].distance != parseFloat\\(document.getElementById\\('distance'\\).value\\)\\) console.error\\('persisted data mismatch'\\); else console.log\\('stored runs:', r\\)\")",
+      "Bash(python3 -c \"import sys,ssl; import webbrowser as w; c=open\\(sys.stderr\\); print\\('opening browser',file=c\\); w.open\\('file://'+sys.path[0]+'/tmp/runs1698547200.html','new'\\);\")",
+      "Bash(mkdir -p public)",
+      "Bash(npm install *)",
+      "Bash(node run_screenshot.js)"
+    ]
+  }
+}
